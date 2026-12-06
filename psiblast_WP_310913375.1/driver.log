@@ -1,0 +1,7 @@
+09:48:57 cycle 1: RID HABJMJUV014
+09:50:03 RID HABJMJUV014 status READY
+09:50:18 cycle 1: included 196
+09:50:30 cycle 1: submitting next iteration with 196 checked_GI
+09:51:01 cycle 2: RID HAC05VR8016
+09:52:07 RID HAC05VR8016 status READY
+09:52:21 cycle 2: included 291, newly included 95, dropped 0
