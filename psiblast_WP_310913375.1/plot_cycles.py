@@ -54,21 +54,24 @@ def main(workdir, out):
     fig, (ax1, ax2) = plt.subplots(
         2, 1, figsize=(14, 5 + 0.35 * len(cycles) + 2.5), sharex=True,
         gridspec_kw={"height_ratios": [3, max(1.2, 0.35 * len(cycles))],
-                     "hspace": 0.06})
+                     "hspace": 0.22})
 
     cmap_lines = plt.get_cmap("viridis")
     for i, c in enumerate(cycles):
-        s = mat[c]
+        # each cycle's curve: its own hits sorted by pE, largest -> smallest
+        s = mat[c].dropna().sort_values(ascending=False)
         col = cmap_lines(i / max(1, len(cycles) - 1))
         lw, alpha = (1.8, 1.0) if c == last else (0.9, 0.7)
         n_inc = int((s >= incl_pe).sum())
-        ax1.plot(x, s.values, color=col, lw=lw, alpha=alpha,
+        ax1.plot(np.arange(len(s)), s.values, color=col, lw=lw, alpha=alpha,
                  label=f"cycle {c}: {int(s.notna().sum())} hits, {n_inc} incl.")
     ax1.axhline(incl_pe, color="crimson", ls="--", lw=1,
                 label=f"inclusion E = {INCL_E:g} (pE {incl_pe:g})")
     ax1.axhline(-np.log10(EXPECT), color="gray", ls=":", lw=1,
                 label=f"E threshold = {EXPECT:g}")
     ax1.set_ylabel("pE = -log10(E-value)")
+    ax1.set_xlabel("Accession rank within each cycle (pE descending)", fontsize=9)
+    ax1.tick_params(labelbottom=True)
     ax1.set_title("PSI-BLAST WP_310913375.1 vs nr_cluster_seq "
                   f"(hitlist 5000, incl. {INCL_E:g}, E {EXPECT:g}) - "
                   f"{len(cycles)} cycle(s)")
@@ -82,20 +85,17 @@ def main(workdir, out):
                     interpolation="nearest", vmin=-np.log10(EXPECT),
                     vmax=np.nanmax(data),
                     extent=(-0.5, len(order) - 0.5, len(cycles) - 0.5, -0.5))
-    # outline cells that pass the inclusion threshold
-    inc = np.where(data >= incl_pe, 1.0, np.nan)
-    ax2.contour(np.arange(len(order)), np.arange(len(cycles)),
-                np.nan_to_num(inc), levels=[0.5], colors="crimson",
-                linewidths=0.6) if len(cycles) > 1 else None
     ax2.set_yticks(range(len(cycles)))
     ax2.set_yticklabels([f"cycle {c}" for c in cycles])
-    ax2.set_xlabel(f"Accession (n = {len(order)}; ordered by cycle {last} "
-                   "E-value, then accessions absent in that cycle)")
+    ax2.set_xlabel(f"Accession (n = {len(order)}; columns in cycle {last} pE "
+                   f"descending order, then accessions absent in cycle {last} "
+                   "by their max pE)")
     if len(order) <= 60:
         ax2.set_xticks(x)
         ax2.set_xticklabels(order, rotation=90, fontsize=6)
     cb = fig.colorbar(im, ax=[ax1, ax2], fraction=0.02, pad=0.01)
     cb.set_label("pE (gray = not in hit list)")
+    cb.ax.axhline(incl_pe, color="crimson", lw=1.5)  # inclusion threshold
 
     fig.savefig(out + ".tmp.png", dpi=150, bbox_inches="tight")
     os.replace(out + ".tmp.png", out)  # update the same file in place
