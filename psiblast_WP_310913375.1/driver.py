@@ -157,8 +157,8 @@ def main(workdir, fig, cycle, rid):
         log(f"cycle {cycle}: RID {rid}")
         wait_ready(rid)
         inc = get_hittable(rid, os.path.join(workdir, f"cycle_{cycle:02d}_hittable.txt"))
-        subprocess.run([sys.executable, plot, workdir, fig], check=True)
         _set_thresh(workdir, cycle)
+        subprocess.run([sys.executable, plot, workdir, fig], check=True)
         with open(os.path.join(workdir, "cycles.tsv"), "a") as f:
             new = sorted(inc - prev_inc) if prev_inc is not None else sorted(inc)
             f.write(f"{cycle}\t{rid}\t{len(inc)}\t{len(new)}\n")

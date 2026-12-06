@@ -76,7 +76,7 @@ def main(workdir, out):
         cs = [c for c in cycles if thr[c] == t]
         ax1.axhline(-np.log10(t), color=["crimson", "darkorange", "purple"][k % 3],
                     ls="--", lw=1, label=f"inclusion E = {t:g} (pE {-np.log10(t):g}), "
-                    f"cycles {cs[0]}-{cs[-1]}")
+                    + (f"cycle {cs[0]}" if len(cs) == 1 else f"cycles {cs[0]}-{cs[-1]}"))
     ax1.axhline(-np.log10(EXPECT), color="gray", ls=":", lw=1,
                 label=f"E threshold = {EXPECT:g}")
     ax1.set_ylabel("pE = -log10(E-value)")
