@@ -17,7 +17,7 @@ import urllib.parse
 import urllib.request
 
 URL = "https://blast.ncbi.nlm.nih.gov/Blast.cgi"
-I_THRESH = 1e-15
+I_THRESH = float(os.environ.get("I_THRESH", "1e-15"))
 MAX_CYCLES = 30
 MIN_GAP = 12.0
 POLL = 65.0
@@ -80,6 +80,26 @@ def get_hittable(rid, path):
     return inc
 
 
+def included_from_file(path):
+    inc = set()
+    for l in open(path):
+        f = l.rstrip("\n").split("\t")
+        if not l.startswith("#") and len(f) >= 12 and float(f[10]) <= I_THRESH:
+            inc.add(f[1])
+    return inc
+
+
+def _set_thresh(workdir, cycle):
+    path = os.path.join(workdir, "thresholds.tsv")
+    d = {}
+    if os.path.exists(path):
+        d = dict(l.split() for l in open(path) if l.strip())
+    d[str(cycle)] = repr(I_THRESH)
+    with open(path, "w") as f:
+        for k in sorted(d, key=int):
+            f.write(f"{k}\t{d[k]}\n")
+
+
 def form_inputs(page, form_id):
     i = page.find(f'id="{form_id}"')
     if i < 0:
@@ -100,7 +120,7 @@ def form_inputs(page, form_id):
     return out
 
 
-def next_iteration(rid, workdir, cycle):
+def next_iteration(rid, workdir, cycle, expected=None):
     page = request({"CMD": "Get", "RID": rid, "FORMAT_TYPE": "HTML",
                     "DESCRIPTIONS": 5000, "ALIGNMENTS": 0,
                     "RUN_PSIBLAST": "on", "RUN_PSIBLAST_FORM": "on",
@@ -116,7 +136,11 @@ def next_iteration(rid, workdir, cycle):
         merged.append((n, sv[-1] if sv else v))
     merged += [(n, v) for n, v in source if n not in tnames]
     merged = [(n, v) for n, v in merged if n != "getSeqGi"]
+    # force the I_THRESH sent with the request to the current threshold
+    merged = [(n, (repr(I_THRESH) if n == "I_THRESH" else v)) for n, v in merged]
     n_checked = sum(1 for n, _ in merged if n == "checked_GI")
+    if expected is not None and {v for n, v in merged if n == "checked_GI"} != expected:
+        raise RuntimeError(f"checked_GI ({n_checked}) != inclusion set ({len(expected)})")
     log(f"cycle {cycle}: submitting next iteration with {n_checked} checked_GI")
     resp = request(merged, "POST")
     m = re.search(r"RID = (\w+)", resp) or re.search(r'name="RID"[^>]*value="(\w+)"', resp)
@@ -134,6 +158,7 @@ def main(workdir, fig, cycle, rid):
         wait_ready(rid)
         inc = get_hittable(rid, os.path.join(workdir, f"cycle_{cycle:02d}_hittable.txt"))
         subprocess.run([sys.executable, plot, workdir, fig], check=True)
+        _set_thresh(workdir, cycle)
         with open(os.path.join(workdir, "cycles.tsv"), "a") as f:
             new = sorted(inc - prev_inc) if prev_inc is not None else sorted(inc)
             f.write(f"{cycle}\t{rid}\t{len(inc)}\t{len(new)}\n")
@@ -150,7 +175,7 @@ def main(workdir, fig, cycle, rid):
             log("stopping: MAX_CYCLES reached")
             return
         prev_inc = inc
-        rid, _ = next_iteration(rid, workdir, cycle)
+        rid, _ = next_iteration(rid, workdir, cycle, inc)
         cycle += 1
 
 

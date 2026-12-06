@@ -42,6 +42,13 @@ def main(workdir, out):
     pes = {c: read_hittable(f) for c, f in zip(cycles, files)}
     mat = pd.DataFrame(pes)  # index = acc, columns = cycle
 
+    tpath = os.path.join(workdir, "thresholds.tsv")
+    thr = {c: INCL_E for c in cycles}
+    if os.path.exists(tpath):
+        for l in open(tpath):
+            if l.strip():
+                k, v = l.split()
+                thr[int(k)] = float(v)
     last = cycles[-1]
     # order: latest-cycle rank first, then accessions seen only earlier
     in_last = mat[last].dropna().sort_values(ascending=False).index
@@ -49,7 +56,7 @@ def main(workdir, out):
     order = list(in_last) + list(rest)
     mat = mat.loc[order]
     x = np.arange(len(order))
-    incl_pe = -np.log10(INCL_E)
+    incl_pe = -np.log10(thr[last])
 
     fig, (ax1, ax2) = plt.subplots(
         2, 1, figsize=(14, 5 + 0.35 * len(cycles) + 2.5), sharex=True,
@@ -62,18 +69,21 @@ def main(workdir, out):
         s = mat[c].dropna().sort_values(ascending=False)
         col = cmap_lines(i / max(1, len(cycles) - 1))
         lw, alpha = (1.8, 1.0) if c == last else (0.9, 0.7)
-        n_inc = int((s >= incl_pe).sum())
+        n_inc = int((s >= -np.log10(thr[c])).sum())
         ax1.plot(np.arange(len(s)), s.values, color=col, lw=lw, alpha=alpha,
-                 label=f"cycle {c}: {int(s.notna().sum())} hits, {n_inc} incl.")
-    ax1.axhline(incl_pe, color="crimson", ls="--", lw=1,
-                label=f"inclusion E = {INCL_E:g} (pE {incl_pe:g})")
+                 label=f"cycle {c}: {len(s)} hits, {n_inc} with E<={thr[c]:g}")
+    for k, t in enumerate(sorted(set(thr[c] for c in cycles), reverse=True)):
+        cs = [c for c in cycles if thr[c] == t]
+        ax1.axhline(-np.log10(t), color=["crimson", "darkorange", "purple"][k % 3],
+                    ls="--", lw=1, label=f"inclusion E = {t:g} (pE {-np.log10(t):g}), "
+                    f"cycles {cs[0]}-{cs[-1]}")
     ax1.axhline(-np.log10(EXPECT), color="gray", ls=":", lw=1,
                 label=f"E threshold = {EXPECT:g}")
     ax1.set_ylabel("pE = -log10(E-value)")
     ax1.set_xlabel("Accession rank within each cycle (pE descending)", fontsize=9)
     ax1.tick_params(labelbottom=True)
     ax1.set_title("PSI-BLAST WP_310913375.1 vs nr_cluster_seq "
-                  f"(hitlist 5000, incl. {INCL_E:g}, E {EXPECT:g}) - "
+                  f"(hitlist 5000, E {EXPECT:g}) - "
                   f"{len(cycles)} cycle(s)")
     ax1.legend(fontsize=8, loc="upper right")
     ax1.grid(alpha=0.3)
