@@ -1,0 +1,4 @@
+23:36:18 FastTree2 start
+23:46:42 FastTree2 done: Total time: 623.69 seconds Unique: 4993/4993 Bad splits: 7/4990 Worst delta-LogLk 5.868
+leaves 4993, without pE 0, pE range 10.4-160.0
+23:46:52 ALL DONE
