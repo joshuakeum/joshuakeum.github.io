@@ -68,7 +68,9 @@ def main(nwk, csv_path, out):
     ts.legend.add_face(TextFace("   red = query", fsize=36, fgcolor="red"),
                        column=steps + 2)
 
-    for ext, kw in ((".png", dict(w=5000, dpi=300)), (".pdf", dict(w=5000))):
+    fmts = {".png": dict(w=5000, dpi=300), ".pdf": dict(w=5000), ".svg": dict(w=5000)}
+    exts = __import__("os").environ.get("OUT_EXTS", ".png,.pdf").split(",")
+    for ext, kw in ((e, fmts[e]) for e in exts):
         t.render(out + ext, tree_style=ts, units="px", **kw)
     t.write(outfile=out + "_midrooted.nwk")
     print(f"leaves {len(t)}, without pE {missing}, pE range {vmin:.1f}-{vmax:.1f}")
