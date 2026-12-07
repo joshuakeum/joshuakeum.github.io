@@ -1,0 +1,8 @@
+# cycle_8 accessions with no sequence in NCBI Entrez (efetch/esummary: "Invalid uid"); not in the tree
+HDO69630.1
+GAC4477758.1
+GAC3267601.1
+HDO72427.1
+GAC4483054.1
+HDO80246.1
+GAC4384443.1

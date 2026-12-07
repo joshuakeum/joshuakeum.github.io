@@ -1,0 +1,688 @@
+Command: /usr/libexec/VeryFastTree/VeryFastTree-avx512f -threads 4 cycle8_FFT-NS-2.aln
+VeryFastTree Version 4.0.3 (OpenMP, AVX512) with SSE3 using threads(4) level 3 deterministic
+Alignment: cycle8_FFT-NS-2.aln
+Amino acid distances: BLOSUM45 Joins: balanced Support: SH-like 1000
+Search: Normal +NNI +SPR (2 rounds range 10) +ML-NNI opt-each=1
+TopHits: 1.00*sqrtN close=default refresh=0.80
+ML Model: Jones-Taylor-Thorton, CAT approximation with 20 rate categories
+Ignored unknown character X (seen 16 times)
+      0.12 seconds: Top hits for      1 of   4993 seqs (at seed      0)
+      0.24 seconds: Top hits for    370 of   4993 seqs (at seed    121)
+      0.41 seconds: Top hits for    916 of   4993 seqs (at seed    401)
+      0.57 seconds: Top hits for   1575 of   4993 seqs (at seed    501)
+      0.70 seconds: Top hits for   1985 of   4993 seqs (at seed    600)
+      0.84 seconds: Top hits for   2284 of   4993 seqs (at seed    805)
+      1.00 seconds: Top hits for   2526 of   4993 seqs (at seed   1000)
+      1.15 seconds: Top hits for   2758 of   4993 seqs (at seed   1205)
+      1.27 seconds: Top hits for   2928 of   4993 seqs (at seed   1404)
+      1.41 seconds: Top hits for   3033 of   4993 seqs (at seed   1704)
+      1.55 seconds: Top hits for   3164 of   4993 seqs (at seed   2014)
+      1.66 seconds: Top hits for   3234 of   4993 seqs (at seed   2335)
+      1.79 seconds: Top hits for   3329 of   4993 seqs (at seed   2712)
+      1.90 seconds: Top hits for   3379 of   4993 seqs (at seed   3011)
+      2.01 seconds: Top hits for   3456 of   4993 seqs (at seed   3502)
+      2.13 seconds: Top hits for   3787 of   4993 seqs (at seed   3926)
+      2.25 seconds: Top hits for   3998 of   4993 seqs (at seed   4209)
+      2.35 seconds: Top hits for   4048 of   4993 seqs (at seed   4701)
+      2.51 seconds: Joined    100 of   4990
+      2.67 seconds: Joined    200 of   4990
+      2.79 seconds: Joined    300 of   4990
+      2.99 seconds: Joined    400 of   4990
+      3.12 seconds: Joined    500 of   4990
+      3.45 seconds: Joined    600 of   4990
+      3.66 seconds: Joined    700 of   4990
+      3.88 seconds: Joined    800 of   4990
+      4.03 seconds: Joined    900 of   4990
+      4.17 seconds: Joined   1000 of   4990
+      4.37 seconds: Joined   1100 of   4990
+      4.50 seconds: Joined   1200 of   4990
+      4.63 seconds: Joined   1300 of   4990
+      4.79 seconds: Joined   1400 of   4990
+      4.89 seconds: Joined   1500 of   4990
+      5.07 seconds: Joined   1600 of   4990
+      5.24 seconds: Joined   1700 of   4990
+      5.41 seconds: Joined   1800 of   4990
+      5.59 seconds: Joined   1900 of   4990
+      5.74 seconds: Joined   2000 of   4990
+      5.98 seconds: Joined   2100 of   4990
+      6.12 seconds: Joined   2200 of   4990
+      6.27 seconds: Joined   2300 of   4990
+      6.43 seconds: Joined   2400 of   4990
+      6.57 seconds: Joined   2500 of   4990
+      6.80 seconds: Joined   2600 of   4990
+      6.97 seconds: Joined   2700 of   4990
+      7.13 seconds: Joined   2800 of   4990
+      7.27 seconds: Joined   2900 of   4990
+      7.48 seconds: Joined   3000 of   4990
+      7.61 seconds: Joined   3100 of   4990
+      7.89 seconds: Joined   3200 of   4990
+      8.06 seconds: Joined   3300 of   4990
+      8.19 seconds: Joined   3400 of   4990
+      8.36 seconds: Joined   3500 of   4990
+      8.54 seconds: Joined   3600 of   4990
+      8.70 seconds: Joined   3700 of   4990
+      8.89 seconds: Joined   3800 of   4990
+      9.05 seconds: Joined   3900 of   4990
+      9.26 seconds: Joined   4000 of   4990
+      9.46 seconds: Joined   4100 of   4990
+      9.64 seconds: Joined   4200 of   4990
+      9.79 seconds: Joined   4300 of   4990
+      9.96 seconds: Joined   4400 of   4990
+     10.19 seconds: Joined   4500 of   4990
+     10.34 seconds: Joined   4600 of   4990
+     10.52 seconds: Joined   4700 of   4990
+     10.72 seconds: Joined   4800 of   4990
+     10.86 seconds: Joined   4900 of   4990
+Initial topology in 10.95 seconds
+Refining topology: 49 rounds ME-NNIs, 2 rounds ME-SPRs, 25 rounds ML-NNIs
+     10.96 seconds: ME NNI round 1 of 49, 316 of 4991 splits, 40 changes (max delta 0.152)
+     11.07 seconds: ME NNI round 1 of 49, 3724 of 4991 splits, 787 changes (max delta 0.487)
+     11.17 seconds: ME NNI round 2 of 49, 1570 of 4991 splits, 158 changes (max delta 0.291)
+     11.27 seconds: ME NNI round 2 of 49, 4651 of 4991 splits, 515 changes (max delta 0.291)
+     11.37 seconds: ME NNI round 3 of 49, 2123 of 4991 splits, 148 changes (max delta 0.277)
+     11.47 seconds: ME NNI round 4 of 49, 1048 of 4991 splits, 57 changes (max delta 0.118)
+     11.58 seconds: ME NNI round 5 of 49, 1203 of 4991 splits, 94 changes (max delta 0.165)
+     11.68 seconds: ME NNI round 6 of 49, 1145 of 4991 splits, 63 changes (max delta 0.241)
+     11.78 seconds: ME NNI round 11 of 49, 1 of 4991 splits
+     12.00 seconds: SPR round   1 of   2, 101 of 9984 nodes
+     12.18 seconds: SPR round   1 of   2, 201 of 9984 nodes
+     12.37 seconds: SPR round   1 of   2, 301 of 9984 nodes
+     12.55 seconds: SPR round   1 of   2, 401 of 9984 nodes
+     12.70 seconds: SPR round   1 of   2, 501 of 9984 nodes
+     12.87 seconds: SPR round   1 of   2, 601 of 9984 nodes
+     13.05 seconds: SPR round   1 of   2, 701 of 9984 nodes
+     13.22 seconds: SPR round   1 of   2, 801 of 9984 nodes
+     13.41 seconds: SPR round   1 of   2, 901 of 9984 nodes
+     13.58 seconds: SPR round   1 of   2, 1001 of 9984 nodes
+     13.73 seconds: SPR round   1 of   2, 1101 of 9984 nodes
+     13.89 seconds: SPR round   1 of   2, 1201 of 9984 nodes
+     14.09 seconds: SPR round   1 of   2, 1301 of 9984 nodes
+     14.25 seconds: SPR round   1 of   2, 1401 of 9984 nodes
+     14.43 seconds: SPR round   1 of   2, 1501 of 9984 nodes
+     14.62 seconds: SPR round   1 of   2, 1601 of 9984 nodes
+     14.77 seconds: SPR round   1 of   2, 1701 of 9984 nodes
+     14.95 seconds: SPR round   1 of   2, 1801 of 9984 nodes
+     15.12 seconds: SPR round   1 of   2, 1901 of 9984 nodes
+     15.32 seconds: SPR round   1 of   2, 2001 of 9984 nodes
+     15.47 seconds: SPR round   1 of   2, 2101 of 9984 nodes
+     15.65 seconds: SPR round   1 of   2, 2201 of 9984 nodes
+     15.84 seconds: SPR round   1 of   2, 2301 of 9984 nodes
+     16.02 seconds: SPR round   1 of   2, 2401 of 9984 nodes
+     16.24 seconds: SPR round   1 of   2, 2501 of 9984 nodes
+     16.42 seconds: SPR round   1 of   2, 2601 of 9984 nodes
+     16.58 seconds: SPR round   1 of   2, 2701 of 9984 nodes
+     16.74 seconds: SPR round   1 of   2, 2801 of 9984 nodes
+     16.94 seconds: SPR round   1 of   2, 2901 of 9984 nodes
+     17.11 seconds: SPR round   1 of   2, 3001 of 9984 nodes
+     17.29 seconds: SPR round   1 of   2, 3101 of 9984 nodes
+     17.46 seconds: SPR round   1 of   2, 3201 of 9984 nodes
+     17.64 seconds: SPR round   1 of   2, 3301 of 9984 nodes
+     17.85 seconds: SPR round   1 of   2, 3401 of 9984 nodes
+     18.03 seconds: SPR round   1 of   2, 3501 of 9984 nodes
+     18.20 seconds: SPR round   1 of   2, 3601 of 9984 nodes
+     18.41 seconds: SPR round   1 of   2, 3701 of 9984 nodes
+     18.61 seconds: SPR round   1 of   2, 3801 of 9984 nodes
+     18.78 seconds: SPR round   1 of   2, 3901 of 9984 nodes
+     18.94 seconds: SPR round   1 of   2, 4001 of 9984 nodes
+     19.13 seconds: SPR round   1 of   2, 4101 of 9984 nodes
+     19.34 seconds: SPR round   1 of   2, 4201 of 9984 nodes
+     19.50 seconds: SPR round   1 of   2, 4301 of 9984 nodes
+     19.72 seconds: SPR round   1 of   2, 4401 of 9984 nodes
+     19.88 seconds: SPR round   1 of   2, 4501 of 9984 nodes
+     20.04 seconds: SPR round   1 of   2, 4601 of 9984 nodes
+     20.25 seconds: SPR round   1 of   2, 4701 of 9984 nodes
+     20.43 seconds: SPR round   1 of   2, 4801 of 9984 nodes
+     20.62 seconds: SPR round   1 of   2, 4901 of 9984 nodes
+     20.81 seconds: SPR round   1 of   2, 5001 of 9984 nodes
+     20.97 seconds: SPR round   1 of   2, 5101 of 9984 nodes
+     21.15 seconds: SPR round   1 of   2, 5201 of 9984 nodes
+     21.31 seconds: SPR round   1 of   2, 5301 of 9984 nodes
+     21.51 seconds: SPR round   1 of   2, 5401 of 9984 nodes
+     21.72 seconds: SPR round   1 of   2, 5501 of 9984 nodes
+     21.88 seconds: SPR round   1 of   2, 5601 of 9984 nodes
+     22.06 seconds: SPR round   1 of   2, 5701 of 9984 nodes
+     22.25 seconds: SPR round   1 of   2, 5801 of 9984 nodes
+     22.44 seconds: SPR round   1 of   2, 5901 of 9984 nodes
+     22.63 seconds: SPR round   1 of   2, 6001 of 9984 nodes
+     22.81 seconds: SPR round   1 of   2, 6101 of 9984 nodes
+     22.98 seconds: SPR round   1 of   2, 6201 of 9984 nodes
+     23.18 seconds: SPR round   1 of   2, 6301 of 9984 nodes
+     23.38 seconds: SPR round   1 of   2, 6401 of 9984 nodes
+     23.60 seconds: SPR round   1 of   2, 6501 of 9984 nodes
+     23.79 seconds: SPR round   1 of   2, 6601 of 9984 nodes
+     23.96 seconds: SPR round   1 of   2, 6701 of 9984 nodes
+     24.14 seconds: SPR round   1 of   2, 6801 of 9984 nodes
+     24.33 seconds: SPR round   1 of   2, 6901 of 9984 nodes
+     24.51 seconds: SPR round   1 of   2, 7001 of 9984 nodes
+     24.69 seconds: SPR round   1 of   2, 7101 of 9984 nodes
+     24.88 seconds: SPR round   1 of   2, 7201 of 9984 nodes
+     25.08 seconds: SPR round   1 of   2, 7301 of 9984 nodes
+     25.24 seconds: SPR round   1 of   2, 7401 of 9984 nodes
+     25.37 seconds: SPR round   1 of   2, 7501 of 9984 nodes
+     25.53 seconds: SPR round   1 of   2, 7601 of 9984 nodes
+     25.69 seconds: SPR round   1 of   2, 7701 of 9984 nodes
+     25.86 seconds: SPR round   1 of   2, 7801 of 9984 nodes
+     26.00 seconds: SPR round   1 of   2, 7901 of 9984 nodes
+     26.18 seconds: SPR round   1 of   2, 8001 of 9984 nodes
+     26.36 seconds: SPR round   1 of   2, 8101 of 9984 nodes
+     26.51 seconds: SPR round   1 of   2, 8201 of 9984 nodes
+     26.66 seconds: SPR round   1 of   2, 8301 of 9984 nodes
+     26.83 seconds: SPR round   1 of   2, 8401 of 9984 nodes
+     27.01 seconds: SPR round   1 of   2, 8501 of 9984 nodes
+     27.15 seconds: SPR round   1 of   2, 8601 of 9984 nodes
+     27.30 seconds: SPR round   1 of   2, 8701 of 9984 nodes
+     27.45 seconds: SPR round   1 of   2, 8801 of 9984 nodes
+     27.62 seconds: SPR round   1 of   2, 8901 of 9984 nodes
+     27.78 seconds: SPR round   1 of   2, 9001 of 9984 nodes
+     28.00 seconds: SPR round   1 of   2, 9101 of 9984 nodes
+     28.17 seconds: SPR round   1 of   2, 9201 of 9984 nodes
+     28.35 seconds: SPR round   1 of   2, 9301 of 9984 nodes
+     28.53 seconds: SPR round   1 of   2, 9401 of 9984 nodes
+     28.73 seconds: SPR round   1 of   2, 9501 of 9984 nodes
+     28.88 seconds: SPR round   1 of   2, 9601 of 9984 nodes
+     29.04 seconds: SPR round   1 of   2, 9701 of 9984 nodes
+     29.25 seconds: SPR round   1 of   2, 9801 of 9984 nodes
+     29.43 seconds: SPR round   1 of   2, 9901 of 9984 nodes
+     29.59 seconds: SPR round   1 of   2, 9985 of 9984 nodes
+     29.69 seconds: ME NNI round 17 of 49, 3304 of 4991 splits, 33 changes (max delta 0.085)
+     29.80 seconds: ME NNI round 18 of 49, 1104 of 4991 splits, 3 changes (max delta 0.001)
+     29.91 seconds: ME NNI round 18 of 49, 4741 of 4991 splits, 25 changes (max delta 0.190)
+     30.17 seconds: SPR round   2 of   2, 101 of 9984 nodes
+     30.33 seconds: SPR round   2 of   2, 201 of 9984 nodes
+     30.53 seconds: SPR round   2 of   2, 301 of 9984 nodes
+     30.78 seconds: SPR round   2 of   2, 401 of 9984 nodes
+     30.95 seconds: SPR round   2 of   2, 501 of 9984 nodes
+     31.13 seconds: SPR round   2 of   2, 601 of 9984 nodes
+     31.31 seconds: SPR round   2 of   2, 701 of 9984 nodes
+     31.46 seconds: SPR round   2 of   2, 801 of 9984 nodes
+     31.68 seconds: SPR round   2 of   2, 901 of 9984 nodes
+     31.87 seconds: SPR round   2 of   2, 1001 of 9984 nodes
+     32.02 seconds: SPR round   2 of   2, 1101 of 9984 nodes
+     32.21 seconds: SPR round   2 of   2, 1201 of 9984 nodes
+     32.40 seconds: SPR round   2 of   2, 1301 of 9984 nodes
+     32.58 seconds: SPR round   2 of   2, 1401 of 9984 nodes
+     32.75 seconds: SPR round   2 of   2, 1501 of 9984 nodes
+     32.92 seconds: SPR round   2 of   2, 1601 of 9984 nodes
+     33.09 seconds: SPR round   2 of   2, 1701 of 9984 nodes
+     33.27 seconds: SPR round   2 of   2, 1801 of 9984 nodes
+     33.45 seconds: SPR round   2 of   2, 1901 of 9984 nodes
+     33.63 seconds: SPR round   2 of   2, 2001 of 9984 nodes
+     33.86 seconds: SPR round   2 of   2, 2101 of 9984 nodes
+     34.15 seconds: SPR round   2 of   2, 2201 of 9984 nodes
+     34.35 seconds: SPR round   2 of   2, 2301 of 9984 nodes
+     34.53 seconds: SPR round   2 of   2, 2401 of 9984 nodes
+     34.69 seconds: SPR round   2 of   2, 2501 of 9984 nodes
+     34.86 seconds: SPR round   2 of   2, 2601 of 9984 nodes
+     35.03 seconds: SPR round   2 of   2, 2701 of 9984 nodes
+     35.20 seconds: SPR round   2 of   2, 2801 of 9984 nodes
+     35.36 seconds: SPR round   2 of   2, 2901 of 9984 nodes
+     35.54 seconds: SPR round   2 of   2, 3001 of 9984 nodes
+     35.71 seconds: SPR round   2 of   2, 3101 of 9984 nodes
+     35.85 seconds: SPR round   2 of   2, 3201 of 9984 nodes
+     36.03 seconds: SPR round   2 of   2, 3301 of 9984 nodes
+     36.25 seconds: SPR round   2 of   2, 3401 of 9984 nodes
+     36.42 seconds: SPR round   2 of   2, 3501 of 9984 nodes
+     36.59 seconds: SPR round   2 of   2, 3601 of 9984 nodes
+     36.75 seconds: SPR round   2 of   2, 3701 of 9984 nodes
+     36.97 seconds: SPR round   2 of   2, 3801 of 9984 nodes
+     37.19 seconds: SPR round   2 of   2, 3901 of 9984 nodes
+     37.35 seconds: SPR round   2 of   2, 4001 of 9984 nodes
+     37.54 seconds: SPR round   2 of   2, 4101 of 9984 nodes
+     37.73 seconds: SPR round   2 of   2, 4201 of 9984 nodes
+     37.89 seconds: SPR round   2 of   2, 4301 of 9984 nodes
+     38.05 seconds: SPR round   2 of   2, 4401 of 9984 nodes
+     38.25 seconds: SPR round   2 of   2, 4501 of 9984 nodes
+     38.41 seconds: SPR round   2 of   2, 4601 of 9984 nodes
+     38.60 seconds: SPR round   2 of   2, 4701 of 9984 nodes
+     38.77 seconds: SPR round   2 of   2, 4801 of 9984 nodes
+     38.93 seconds: SPR round   2 of   2, 4901 of 9984 nodes
+     39.12 seconds: SPR round   2 of   2, 5001 of 9984 nodes
+     39.30 seconds: SPR round   2 of   2, 5101 of 9984 nodes
+     39.48 seconds: SPR round   2 of   2, 5201 of 9984 nodes
+     39.63 seconds: SPR round   2 of   2, 5301 of 9984 nodes
+     39.81 seconds: SPR round   2 of   2, 5401 of 9984 nodes
+     39.98 seconds: SPR round   2 of   2, 5501 of 9984 nodes
+     40.14 seconds: SPR round   2 of   2, 5601 of 9984 nodes
+     40.32 seconds: SPR round   2 of   2, 5701 of 9984 nodes
+     40.48 seconds: SPR round   2 of   2, 5801 of 9984 nodes
+     40.67 seconds: SPR round   2 of   2, 5901 of 9984 nodes
+     40.94 seconds: SPR round   2 of   2, 6001 of 9984 nodes
+     41.14 seconds: SPR round   2 of   2, 6101 of 9984 nodes
+     41.30 seconds: SPR round   2 of   2, 6201 of 9984 nodes
+     41.50 seconds: SPR round   2 of   2, 6301 of 9984 nodes
+     41.67 seconds: SPR round   2 of   2, 6401 of 9984 nodes
+     41.89 seconds: SPR round   2 of   2, 6501 of 9984 nodes
+     42.07 seconds: SPR round   2 of   2, 6601 of 9984 nodes
+     42.24 seconds: SPR round   2 of   2, 6701 of 9984 nodes
+     42.43 seconds: SPR round   2 of   2, 6801 of 9984 nodes
+     42.60 seconds: SPR round   2 of   2, 6901 of 9984 nodes
+     42.78 seconds: SPR round   2 of   2, 7001 of 9984 nodes
+     42.96 seconds: SPR round   2 of   2, 7101 of 9984 nodes
+     43.14 seconds: SPR round   2 of   2, 7201 of 9984 nodes
+     43.34 seconds: SPR round   2 of   2, 7301 of 9984 nodes
+     43.50 seconds: SPR round   2 of   2, 7401 of 9984 nodes
+     43.63 seconds: SPR round   2 of   2, 7501 of 9984 nodes
+     43.80 seconds: SPR round   2 of   2, 7601 of 9984 nodes
+     43.95 seconds: SPR round   2 of   2, 7701 of 9984 nodes
+     44.16 seconds: SPR round   2 of   2, 7801 of 9984 nodes
+     44.31 seconds: SPR round   2 of   2, 7901 of 9984 nodes
+     44.48 seconds: SPR round   2 of   2, 8001 of 9984 nodes
+     44.67 seconds: SPR round   2 of   2, 8101 of 9984 nodes
+     44.83 seconds: SPR round   2 of   2, 8201 of 9984 nodes
+     44.99 seconds: SPR round   2 of   2, 8301 of 9984 nodes
+     45.17 seconds: SPR round   2 of   2, 8401 of 9984 nodes
+     45.32 seconds: SPR round   2 of   2, 8501 of 9984 nodes
+     45.46 seconds: SPR round   2 of   2, 8601 of 9984 nodes
+     45.61 seconds: SPR round   2 of   2, 8701 of 9984 nodes
+     45.77 seconds: SPR round   2 of   2, 8801 of 9984 nodes
+     45.91 seconds: SPR round   2 of   2, 8901 of 9984 nodes
+     46.06 seconds: SPR round   2 of   2, 9001 of 9984 nodes
+     46.27 seconds: SPR round   2 of   2, 9101 of 9984 nodes
+     46.46 seconds: SPR round   2 of   2, 9201 of 9984 nodes
+     46.66 seconds: SPR round   2 of   2, 9301 of 9984 nodes
+     46.83 seconds: SPR round   2 of   2, 9401 of 9984 nodes
+     47.04 seconds: SPR round   2 of   2, 9501 of 9984 nodes
+     47.21 seconds: SPR round   2 of   2, 9601 of 9984 nodes
+     47.37 seconds: SPR round   2 of   2, 9701 of 9984 nodes
+     47.60 seconds: SPR round   2 of   2, 9801 of 9984 nodes
+     47.75 seconds: SPR round   2 of   2, 9901 of 9984 nodes
+     47.92 seconds: SPR round   2 of   2, 9985 of 9984 nodes
+     48.02 seconds: ME NNI round 33 of 49, 3327 of 4991 splits, 3 changes (max delta 0.002)
+     48.12 seconds: ME NNI round 34 of 49, 1087 of 4991 splits, 0 changes
+     48.23 seconds: ME NNI round 34 of 49, 4890 of 4991 splits, 3 changes (max delta 0.007)
+Total branch-length 812.809 after 48.42 sec
+     48.45 seconds: Tree partitioned theoretical speedup 3.66 of 4
+     49.16 seconds: ML Lengths 101 of 4991 splits
+     49.83 seconds: ML Lengths 501 of 4991 splits
+     50.51 seconds: ML Lengths 901 of 4991 splits
+     51.19 seconds: ML Lengths 1301 of 4991 splits
+     51.31 seconds: ML Lengths 1601 of 4991 splits
+     51.86 seconds: ML Lengths 1701 of 4991 splits
+     51.96 seconds: ML Lengths 1801 of 4991 splits
+     52.44 seconds: ML Lengths 2101 of 4991 splits
+     52.57 seconds: ML Lengths 2201 of 4991 splits
+     53.00 seconds: ML Lengths 2501 of 4991 splits
+     53.12 seconds: ML Lengths 2601 of 4991 splits
+     53.54 seconds: ML Lengths 2901 of 4991 splits
+     53.66 seconds: ML Lengths 3001 of 4991 splits
+     53.79 seconds: ML Lengths 3201 of 4991 splits
+     54.11 seconds: ML Lengths 3301 of 4991 splits
+     54.28 seconds: ML Lengths 3401 of 4991 splits
+     54.39 seconds: ML Lengths 3601 of 4991 splits
+     54.66 seconds: ML Lengths 3701 of 4991 splits
+     54.85 seconds: ML Lengths 3801 of 4991 splits
+     54.97 seconds: ML Lengths 4001 of 4991 splits
+     55.20 seconds: ML Lengths 4101 of 4991 splits
+     55.41 seconds: ML Lengths 4201 of 4991 splits
+     55.53 seconds: ML Lengths 4401 of 4991 splits
+     55.78 seconds: ML Lengths 4501 of 4991 splits
+     56.09 seconds: ML Lengths 4601 of 4991 splits
+     56.60 seconds: ML Lengths 4701 of 4991 splits
+     56.90 seconds: ML NNI round 1 of 25, 4991 splits
+     57.03 seconds: ML NNI round 1 of 25, 74 of 4991 splits, 1 changes (max delta 0.803)
+     57.18 seconds: ML NNI round 1 of 25, 113 of 4991 splits, 6 changes (max delta 5.504)
+     57.29 seconds: ML NNI round 1 of 25, 155 of 4991 splits, 11 changes (max delta 7.736)
+     57.43 seconds: ML NNI round 1 of 25, 218 of 4991 splits, 24 changes (max delta 9.733)
+     57.55 seconds: ML NNI round 1 of 25, 270 of 4991 splits, 34 changes (max delta 9.733)
+     57.73 seconds: ML NNI round 1 of 25, 377 of 4991 splits, 46 changes (max delta 11.474)
+     57.84 seconds: ML NNI round 1 of 25, 486 of 4991 splits, 56 changes (max delta 11.474)
+     58.00 seconds: ML NNI round 1 of 25, 550 of 4991 splits, 67 changes (max delta 11.782)
+     58.19 seconds: ML NNI round 1 of 25, 622 of 4991 splits, 75 changes (max delta 11.782)
+     58.37 seconds: ML NNI round 1 of 25, 650 of 4991 splits, 77 changes (max delta 11.782)
+     58.48 seconds: ML NNI round 1 of 25, 787 of 4991 splits, 98 changes (max delta 11.782)
+     58.63 seconds: ML NNI round 1 of 25, 887 of 4991 splits, 104 changes (max delta 11.782)
+     58.80 seconds: ML NNI round 1 of 25, 1015 of 4991 splits, 133 changes (max delta 11.782)
+     58.94 seconds: ML NNI round 1 of 25, 1040 of 4991 splits, 139 changes (max delta 11.782)
+     59.08 seconds: ML NNI round 1 of 25, 1209 of 4991 splits, 157 changes (max delta 11.782)
+     59.38 seconds: ML NNI round 1 of 25, 1298 of 4991 splits, 167 changes (max delta 21.424)
+     59.52 seconds: ML NNI round 1 of 25, 1546 of 4991 splits, 197 changes (max delta 21.424)
+     59.64 seconds: ML NNI round 1 of 25, 1642 of 4991 splits, 210 changes (max delta 21.424)
+     59.79 seconds: ML NNI round 1 of 25, 1670 of 4991 splits, 215 changes (max delta 21.424)
+     60.26 seconds: ML NNI round 1 of 25, 1770 of 4991 splits, 225 changes (max delta 21.424)
+     60.36 seconds: ML NNI round 1 of 25, 1922 of 4991 splits, 254 changes (max delta 21.424)
+     60.50 seconds: ML NNI round 1 of 25, 1988 of 4991 splits, 257 changes (max delta 21.424)
+     60.66 seconds: ML NNI round 1 of 25, 2110 of 4991 splits, 276 changes (max delta 21.424)
+     60.89 seconds: ML NNI round 1 of 25, 2172 of 4991 splits, 288 changes (max delta 21.424)
+     61.10 seconds: ML NNI round 1 of 25, 2201 of 4991 splits, 290 changes (max delta 21.424)
+     61.25 seconds: ML NNI round 1 of 25, 2401 of 4991 splits, 315 changes (max delta 21.424)
+     61.46 seconds: ML NNI round 1 of 25, 2483 of 4991 splits, 327 changes (max delta 21.424)
+     61.64 seconds: ML NNI round 1 of 25, 2520 of 4991 splits, 331 changes (max delta 21.424)
+     61.82 seconds: ML NNI round 1 of 25, 2620 of 4991 splits, 351 changes (max delta 21.424)
+     62.00 seconds: ML NNI round 1 of 25, 2720 of 4991 splits, 361 changes (max delta 21.424)
+     62.18 seconds: ML NNI round 1 of 25, 2848 of 4991 splits, 386 changes (max delta 21.424)
+     62.44 seconds: ML NNI round 1 of 25, 2919 of 4991 splits, 394 changes (max delta 21.424)
+     62.65 seconds: ML NNI round 1 of 25, 3085 of 4991 splits, 422 changes (max delta 21.424)
+     62.89 seconds: ML NNI round 1 of 25, 3122 of 4991 splits, 424 changes (max delta 21.424)
+     63.04 seconds: ML NNI round 1 of 25, 3188 of 4991 splits, 432 changes (max delta 21.424)
+     63.22 seconds: ML NNI round 1 of 25, 3288 of 4991 splits, 445 changes (max delta 21.424)
+     63.34 seconds: ML NNI round 1 of 25, 3415 of 4991 splits, 473 changes (max delta 21.424)
+     63.51 seconds: ML NNI round 1 of 25, 3446 of 4991 splits, 477 changes (max delta 21.424)
+     63.62 seconds: ML NNI round 1 of 25, 3466 of 4991 splits, 479 changes (max delta 21.424)
+     63.76 seconds: ML NNI round 1 of 25, 3566 of 4991 splits, 492 changes (max delta 21.424)
+     64.06 seconds: ML NNI round 1 of 25, 3638 of 4991 splits, 505 changes (max delta 21.424)
+     64.19 seconds: ML NNI round 1 of 25, 3786 of 4991 splits, 527 changes (max delta 21.424)
+     64.45 seconds: ML NNI round 1 of 25, 3908 of 4991 splits, 541 changes (max delta 21.424)
+     64.60 seconds: ML NNI round 1 of 25, 3952 of 4991 splits, 542 changes (max delta 21.424)
+     64.76 seconds: ML NNI round 1 of 25, 4052 of 4991 splits, 553 changes (max delta 21.424)
+     64.99 seconds: ML NNI round 1 of 25, 4152 of 4991 splits, 571 changes (max delta 21.424)
+     65.10 seconds: ML NNI round 1 of 25, 4175 of 4991 splits, 573 changes (max delta 21.424)
+     65.31 seconds: ML NNI round 1 of 25, 4442 of 4991 splits, 604 changes (max delta 38.339)
+     65.44 seconds: ML NNI round 1 of 25, 4452 of 4991 splits, 607 changes (max delta 38.339)
+     65.69 seconds: ML NNI round 1 of 25, 4551 of 4991 splits, 620 changes (max delta 38.339)
+     66.38 seconds: ML NNI round 1 of 25, 4651 of 4991 splits, 640 changes (max delta 38.339)
+     67.04 seconds: ML NNI round 1 of 25, 4751 of 4991 splits, 655 changes (max delta 38.339)
+     67.34 seconds: ML NNI round 1 of 25, 4790 of 4991 splits, 664 changes (max delta 38.339)
+     68.20 seconds: ML NNI round 1 of 25, 4890 of 4991 splits, 689 changes (max delta 38.339)
+     69.10 seconds: ML NNI round 1 of 25, 4990 of 4991 splits, 711 changes (max delta 38.339)
+ML-NNI round 1: LogLk = -1507537.810 NNIs 712 max delta 38.34 Time 69.14
+     69.37 seconds: Site likelihoods with rate category 1 of 20
+     69.57 seconds: Site likelihoods with rate category 2 of 20
+     69.78 seconds: Site likelihoods with rate category 3 of 20
+     69.98 seconds: Site likelihoods with rate category 4 of 20
+     70.19 seconds: Site likelihoods with rate category 5 of 20
+     70.39 seconds: Site likelihoods with rate category 6 of 20
+     70.59 seconds: Site likelihoods with rate category 7 of 20
+     70.79 seconds: Site likelihoods with rate category 8 of 20
+     70.99 seconds: Site likelihoods with rate category 9 of 20
+     71.18 seconds: Site likelihoods with rate category 10 of 20
+     71.38 seconds: Site likelihoods with rate category 11 of 20
+     71.59 seconds: Site likelihoods with rate category 12 of 20
+     71.81 seconds: Site likelihoods with rate category 13 of 20
+     72.01 seconds: Site likelihoods with rate category 14 of 20
+     72.22 seconds: Site likelihoods with rate category 15 of 20
+     72.41 seconds: Site likelihoods with rate category 16 of 20
+     72.59 seconds: Site likelihoods with rate category 17 of 20
+     72.77 seconds: Site likelihoods with rate category 18 of 20
+     72.96 seconds: Site likelihoods with rate category 19 of 20
+     73.15 seconds: Site likelihoods with rate category 20 of 20
+Switched to using 20 rate categories (CAT approximation)
+Rate categories were divided by 1.037 so that average rate = 1.0
+CAT-based log-likelihoods may not be comparable across runs
+Use -gamma for approximate but comparable Gamma(20) log-likelihoods
+     73.48 seconds: ML NNI round 2 of 25, 4991 splits
+     73.59 seconds: ML NNI round 2 of 25, 55 of 4991 splits, 2 changes (max delta 1.335)
+     73.82 seconds: ML NNI round 2 of 25, 126 of 4991 splits, 4 changes (max delta 1.531)
+     73.94 seconds: ML NNI round 2 of 25, 192 of 4991 splits, 11 changes (max delta 3.705)
+     74.10 seconds: ML NNI round 2 of 25, 284 of 4991 splits, 18 changes (max delta 5.613)
+     74.20 seconds: ML NNI round 2 of 25, 350 of 4991 splits, 22 changes (max delta 15.516)
+     74.34 seconds: ML NNI round 2 of 25, 468 of 4991 splits, 30 changes (max delta 15.516)
+     74.50 seconds: ML NNI round 2 of 25, 510 of 4991 splits, 32 changes (max delta 15.516)
+     74.63 seconds: ML NNI round 2 of 25, 584 of 4991 splits, 39 changes (max delta 15.516)
+     74.75 seconds: ML NNI round 2 of 25, 689 of 4991 splits, 49 changes (max delta 15.516)
+     74.92 seconds: ML NNI round 2 of 25, 809 of 4991 splits, 56 changes (max delta 15.516)
+     75.06 seconds: ML NNI round 2 of 25, 929 of 4991 splits, 65 changes (max delta 15.516)
+     75.20 seconds: ML NNI round 2 of 25, 976 of 4991 splits, 66 changes (max delta 15.516)
+     75.40 seconds: ML NNI round 2 of 25, 1011 of 4991 splits, 67 changes (max delta 15.516)
+     75.52 seconds: ML NNI round 2 of 25, 1184 of 4991 splits, 77 changes (max delta 15.516)
+     75.64 seconds: ML NNI round 2 of 25, 1205 of 4991 splits, 77 changes (max delta 15.516)
+     75.79 seconds: ML NNI round 2 of 25, 1302 of 4991 splits, 80 changes (max delta 15.516)
+     75.92 seconds: ML NNI round 2 of 25, 1343 of 4991 splits, 80 changes (max delta 15.516)
+     76.05 seconds: ML NNI round 2 of 25, 1503 of 4991 splits, 92 changes (max delta 15.516)
+     76.22 seconds: ML NNI round 2 of 25, 1603 of 4991 splits, 101 changes (max delta 15.516)
+     76.45 seconds: ML NNI round 2 of 25, 1637 of 4991 splits, 105 changes (max delta 15.516)
+     76.66 seconds: ML NNI round 2 of 25, 1707 of 4991 splits, 116 changes (max delta 15.516)
+     76.78 seconds: ML NNI round 2 of 25, 1819 of 4991 splits, 127 changes (max delta 15.516)
+     77.02 seconds: ML NNI round 2 of 25, 1919 of 4991 splits, 135 changes (max delta 15.516)
+     77.24 seconds: ML NNI round 2 of 25, 1989 of 4991 splits, 144 changes (max delta 15.516)
+     77.41 seconds: ML NNI round 2 of 25, 2089 of 4991 splits, 148 changes (max delta 15.516)
+     77.52 seconds: ML NNI round 2 of 25, 2106 of 4991 splits, 149 changes (max delta 15.516)
+     77.65 seconds: ML NNI round 2 of 25, 2187 of 4991 splits, 157 changes (max delta 15.516)
+     77.78 seconds: ML NNI round 2 of 25, 2287 of 4991 splits, 173 changes (max delta 15.516)
+     77.90 seconds: ML NNI round 2 of 25, 2335 of 4991 splits, 176 changes (max delta 15.516)
+     78.25 seconds: ML NNI round 2 of 25, 2435 of 4991 splits, 189 changes (max delta 15.516)
+     78.39 seconds: ML NNI round 2 of 25, 2496 of 4991 splits, 197 changes (max delta 15.516)
+     78.53 seconds: ML NNI round 2 of 25, 2660 of 4991 splits, 206 changes (max delta 15.516)
+     78.65 seconds: ML NNI round 2 of 25, 2802 of 4991 splits, 213 changes (max delta 15.516)
+     78.85 seconds: ML NNI round 2 of 25, 2921 of 4991 splits, 216 changes (max delta 15.516)
+     79.00 seconds: ML NNI round 2 of 25, 2970 of 4991 splits, 222 changes (max delta 15.516)
+     79.11 seconds: ML NNI round 2 of 25, 2999 of 4991 splits, 222 changes (max delta 15.516)
+     79.28 seconds: ML NNI round 2 of 25, 3099 of 4991 splits, 228 changes (max delta 15.516)
+     79.48 seconds: ML NNI round 2 of 25, 3199 of 4991 splits, 233 changes (max delta 15.516)
+     79.62 seconds: ML NNI round 2 of 25, 3324 of 4991 splits, 240 changes (max delta 15.516)
+     79.87 seconds: ML NNI round 2 of 25, 3424 of 4991 splits, 248 changes (max delta 15.516)
+     79.98 seconds: ML NNI round 2 of 25, 3524 of 4991 splits, 256 changes (max delta 15.516)
+     80.32 seconds: ML NNI round 2 of 25, 3717 of 4991 splits, 269 changes (max delta 15.516)
+     80.47 seconds: ML NNI round 2 of 25, 3817 of 4991 splits, 271 changes (max delta 15.516)
+     80.82 seconds: ML NNI round 2 of 25, 4054 of 4991 splits, 290 changes (max delta 15.516)
+     80.99 seconds: ML NNI round 2 of 25, 4077 of 4991 splits, 293 changes (max delta 15.516)
+     81.10 seconds: ML NNI round 2 of 25, 4201 of 4991 splits, 298 changes (max delta 15.516)
+     81.37 seconds: ML NNI round 2 of 25, 4265 of 4991 splits, 300 changes (max delta 15.516)
+     81.60 seconds: ML NNI round 2 of 25, 4494 of 4991 splits, 321 changes (max delta 15.516)
+     81.71 seconds: ML NNI round 2 of 25, 4513 of 4991 splits, 321 changes (max delta 15.516)
+     82.25 seconds: ML NNI round 2 of 25, 4655 of 4991 splits, 332 changes (max delta 15.516)
+     82.39 seconds: ML NNI round 2 of 25, 4777 of 4991 splits, 349 changes (max delta 16.599)
+     82.71 seconds: ML NNI round 2 of 25, 4817 of 4991 splits, 356 changes (max delta 16.599)
+     83.70 seconds: ML NNI round 2 of 25, 4920 of 4991 splits, 373 changes (max delta 16.599)
+     84.28 seconds: ML NNI round 2 of 25, 4991 of 4991 splits, 388 changes (max delta 16.599)
+ML-NNI round 2: LogLk = -1428839.956 NNIs 388 max delta 16.60 Time 84.32
+     84.42 seconds: ML NNI round 3 of 25, 22 of 4991 splits, 1 changes (max delta 0.223)
+     84.56 seconds: ML NNI round 3 of 25, 57 of 4991 splits, 2 changes (max delta 16.422)
+     84.66 seconds: ML NNI round 3 of 25, 133 of 4991 splits, 2 changes (max delta 16.422)
+     84.79 seconds: ML NNI round 3 of 25, 163 of 4991 splits, 2 changes (max delta 16.422)
+     84.92 seconds: ML NNI round 3 of 25, 220 of 4991 splits, 7 changes (max delta 16.422)
+     85.03 seconds: ML NNI round 3 of 25, 280 of 4991 splits, 7 changes (max delta 16.422)
+     85.22 seconds: ML NNI round 3 of 25, 330 of 4991 splits, 8 changes (max delta 16.422)
+     85.36 seconds: ML NNI round 3 of 25, 445 of 4991 splits, 13 changes (max delta 16.422)
+     85.53 seconds: ML NNI round 3 of 25, 499 of 4991 splits, 17 changes (max delta 16.422)
+     85.63 seconds: ML NNI round 3 of 25, 555 of 4991 splits, 18 changes (max delta 16.422)
+     85.77 seconds: ML NNI round 3 of 25, 588 of 4991 splits, 18 changes (max delta 16.422)
+     85.88 seconds: ML NNI round 3 of 25, 645 of 4991 splits, 20 changes (max delta 16.422)
+     86.08 seconds: ML NNI round 3 of 25, 719 of 4991 splits, 22 changes (max delta 16.422)
+     86.21 seconds: ML NNI round 3 of 25, 740 of 4991 splits, 22 changes (max delta 16.422)
+     86.33 seconds: ML NNI round 3 of 25, 833 of 4991 splits, 23 changes (max delta 16.422)
+     86.48 seconds: ML NNI round 3 of 25, 866 of 4991 splits, 23 changes (max delta 16.422)
+     86.63 seconds: ML NNI round 3 of 25, 898 of 4991 splits, 24 changes (max delta 16.422)
+     86.74 seconds: ML NNI round 3 of 25, 1096 of 4991 splits, 31 changes (max delta 16.422)
+     86.90 seconds: ML NNI round 3 of 25, 1143 of 4991 splits, 31 changes (max delta 16.422)
+     87.08 seconds: ML NNI round 3 of 25, 1184 of 4991 splits, 32 changes (max delta 16.422)
+     87.22 seconds: ML NNI round 3 of 25, 1203 of 4991 splits, 33 changes (max delta 16.422)
+     87.42 seconds: ML NNI round 3 of 25, 1254 of 4991 splits, 35 changes (max delta 16.422)
+     87.62 seconds: ML NNI round 3 of 25, 1337 of 4991 splits, 37 changes (max delta 16.422)
+     87.72 seconds: ML NNI round 3 of 25, 1358 of 4991 splits, 37 changes (max delta 16.422)
+     87.85 seconds: ML NNI round 3 of 25, 1389 of 4991 splits, 38 changes (max delta 16.422)
+     88.34 seconds: ML NNI round 3 of 25, 1579 of 4991 splits, 52 changes (max delta 16.422)
+     88.67 seconds: ML NNI round 3 of 25, 1668 of 4991 splits, 53 changes (max delta 16.422)
+     88.88 seconds: ML NNI round 3 of 25, 1683 of 4991 splits, 54 changes (max delta 16.422)
+     89.14 seconds: ML NNI round 3 of 25, 1789 of 4991 splits, 62 changes (max delta 16.422)
+     89.29 seconds: ML NNI round 3 of 25, 1895 of 4991 splits, 66 changes (max delta 16.422)
+     89.42 seconds: ML NNI round 3 of 25, 2008 of 4991 splits, 72 changes (max delta 16.422)
+     89.75 seconds: ML NNI round 3 of 25, 2034 of 4991 splits, 74 changes (max delta 16.422)
+     89.94 seconds: ML NNI round 3 of 25, 2138 of 4991 splits, 74 changes (max delta 16.422)
+     90.26 seconds: ML NNI round 3 of 25, 2161 of 4991 splits, 76 changes (max delta 16.422)
+     90.39 seconds: ML NNI round 3 of 25, 2260 of 4991 splits, 77 changes (max delta 16.422)
+     90.56 seconds: ML NNI round 3 of 25, 2328 of 4991 splits, 77 changes (max delta 16.422)
+     90.88 seconds: ML NNI round 3 of 25, 2363 of 4991 splits, 77 changes (max delta 16.422)
+     90.99 seconds: ML NNI round 3 of 25, 2438 of 4991 splits, 80 changes (max delta 16.422)
+     91.15 seconds: ML NNI round 3 of 25, 2557 of 4991 splits, 83 changes (max delta 16.422)
+     91.26 seconds: ML NNI round 3 of 25, 2680 of 4991 splits, 86 changes (max delta 16.422)
+     91.45 seconds: ML NNI round 3 of 25, 2708 of 4991 splits, 89 changes (max delta 16.422)
+     91.68 seconds: ML NNI round 3 of 25, 2742 of 4991 splits, 91 changes (max delta 16.422)
+     91.92 seconds: ML NNI round 3 of 25, 2771 of 4991 splits, 91 changes (max delta 16.422)
+     92.11 seconds: ML NNI round 3 of 25, 2892 of 4991 splits, 94 changes (max delta 16.422)
+     92.68 seconds: ML NNI round 3 of 25, 2982 of 4991 splits, 100 changes (max delta 16.422)
+     93.06 seconds: ML NNI round 3 of 25, 3029 of 4991 splits, 104 changes (max delta 16.422)
+     93.92 seconds: ML NNI round 3 of 25, 3129 of 4991 splits, 107 changes (max delta 16.422)
+     94.75 seconds: ML NNI round 3 of 25, 3216 of 4991 splits, 121 changes (max delta 16.422)
+ML-NNI round 3: LogLk = -1428520.386 NNIs 121 max delta 16.42 Time 94.78
+     94.86 seconds: ML NNI round 4 of 25, 8 of 4991 splits, 0 changes
+     94.96 seconds: ML NNI round 4 of 25, 45 of 4991 splits, 1 changes (max delta 5.315)
+     95.08 seconds: ML NNI round 4 of 25, 80 of 4991 splits, 1 changes (max delta 5.315)
+     95.23 seconds: ML NNI round 4 of 25, 124 of 4991 splits, 4 changes (max delta 5.315)
+     95.33 seconds: ML NNI round 4 of 25, 185 of 4991 splits, 4 changes (max delta 5.315)
+     95.50 seconds: ML NNI round 4 of 25, 242 of 4991 splits, 6 changes (max delta 5.315)
+     95.72 seconds: ML NNI round 4 of 25, 310 of 4991 splits, 6 changes (max delta 5.315)
+     95.87 seconds: ML NNI round 4 of 25, 420 of 4991 splits, 6 changes (max delta 5.315)
+     95.98 seconds: ML NNI round 4 of 25, 456 of 4991 splits, 6 changes (max delta 5.315)
+     96.16 seconds: ML NNI round 4 of 25, 537 of 4991 splits, 7 changes (max delta 5.315)
+     96.32 seconds: ML NNI round 4 of 25, 616 of 4991 splits, 8 changes (max delta 5.315)
+     96.49 seconds: ML NNI round 4 of 25, 659 of 4991 splits, 8 changes (max delta 5.315)
+     96.73 seconds: ML NNI round 4 of 25, 726 of 4991 splits, 9 changes (max delta 5.315)
+     96.85 seconds: ML NNI round 4 of 25, 842 of 4991 splits, 14 changes (max delta 5.315)
+     96.96 seconds: ML NNI round 4 of 25, 855 of 4991 splits, 14 changes (max delta 5.315)
+     97.06 seconds: ML NNI round 4 of 25, 866 of 4991 splits, 14 changes (max delta 5.315)
+     97.53 seconds: ML NNI round 4 of 25, 993 of 4991 splits, 19 changes (max delta 5.766)
+     97.64 seconds: ML NNI round 4 of 25, 1047 of 4991 splits, 21 changes (max delta 5.766)
+     97.81 seconds: ML NNI round 4 of 25, 1185 of 4991 splits, 23 changes (max delta 5.766)
+     97.95 seconds: ML NNI round 4 of 25, 1300 of 4991 splits, 28 changes (max delta 5.766)
+     98.13 seconds: ML NNI round 4 of 25, 1331 of 4991 splits, 28 changes (max delta 5.766)
+     98.24 seconds: ML NNI round 4 of 25, 1339 of 4991 splits, 28 changes (max delta 5.766)
+     98.36 seconds: ML NNI round 4 of 25, 1385 of 4991 splits, 29 changes (max delta 5.766)
+     98.47 seconds: ML NNI round 4 of 25, 1493 of 4991 splits, 33 changes (max delta 5.766)
+     98.67 seconds: ML NNI round 4 of 25, 1534 of 4991 splits, 33 changes (max delta 5.766)
+     98.89 seconds: ML NNI round 4 of 25, 1604 of 4991 splits, 36 changes (max delta 5.766)
+     99.00 seconds: ML NNI round 4 of 25, 1628 of 4991 splits, 39 changes (max delta 5.766)
+     99.30 seconds: ML NNI round 4 of 25, 1742 of 4991 splits, 43 changes (max delta 5.766)
+     99.70 seconds: ML NNI round 4 of 25, 1819 of 4991 splits, 45 changes (max delta 5.766)
+     99.95 seconds: ML NNI round 4 of 25, 1842 of 4991 splits, 46 changes (max delta 7.158)
+    100.85 seconds: ML NNI round 4 of 25, 1942 of 4991 splits, 49 changes (max delta 7.158)
+    101.62 seconds: ML NNI round 4 of 25, 2030 of 4991 splits, 60 changes (max delta 10.861)
+ML-NNI round 4: LogLk = -1428385.585 NNIs 60 max delta 10.86 Time 101.66
+    101.73 seconds: ML NNI round 5 of 25, 20 of 4991 splits, 0 changes
+    101.84 seconds: ML NNI round 5 of 25, 33 of 4991 splits, 2 changes (max delta 4.157)
+    101.95 seconds: ML NNI round 5 of 25, 85 of 4991 splits, 2 changes (max delta 4.157)
+    102.07 seconds: ML NNI round 5 of 25, 100 of 4991 splits, 2 changes (max delta 4.157)
+    102.19 seconds: ML NNI round 5 of 25, 169 of 4991 splits, 4 changes (max delta 6.163)
+    102.32 seconds: ML NNI round 5 of 25, 211 of 4991 splits, 5 changes (max delta 6.163)
+    102.43 seconds: ML NNI round 5 of 25, 264 of 4991 splits, 5 changes (max delta 6.163)
+    102.57 seconds: ML NNI round 5 of 25, 301 of 4991 splits, 5 changes (max delta 6.163)
+    102.72 seconds: ML NNI round 5 of 25, 362 of 4991 splits, 6 changes (max delta 6.163)
+    102.85 seconds: ML NNI round 5 of 25, 426 of 4991 splits, 7 changes (max delta 6.556)
+    103.01 seconds: ML NNI round 5 of 25, 512 of 4991 splits, 8 changes (max delta 6.556)
+    103.18 seconds: ML NNI round 5 of 25, 562 of 4991 splits, 10 changes (max delta 6.556)
+    103.39 seconds: ML NNI round 5 of 25, 640 of 4991 splits, 12 changes (max delta 6.556)
+    103.99 seconds: ML NNI round 5 of 25, 733 of 4991 splits, 15 changes (max delta 6.556)
+    104.83 seconds: ML NNI round 5 of 25, 833 of 4991 splits, 17 changes (max delta 6.556)
+    105.26 seconds: ML NNI round 5 of 25, 883 of 4991 splits, 19 changes (max delta 6.556)
+ML-NNI round 5: LogLk = -1428332.339 NNIs 19 max delta 6.56 Time 105.29
+    105.38 seconds: ML NNI round 6 of 25, 17 of 4991 splits, 0 changes
+    105.48 seconds: ML NNI round 6 of 25, 59 of 4991 splits, 0 changes
+    105.65 seconds: ML NNI round 6 of 25, 124 of 4991 splits, 0 changes
+    105.76 seconds: ML NNI round 6 of 25, 165 of 4991 splits, 0 changes
+    105.88 seconds: ML NNI round 6 of 25, 190 of 4991 splits, 0 changes
+    106.02 seconds: ML NNI round 6 of 25, 218 of 4991 splits, 0 changes
+    106.15 seconds: ML NNI round 6 of 25, 298 of 4991 splits, 4 changes (max delta 3.825)
+    106.93 seconds: ML NNI round 6 of 25, 396 of 4991 splits, 7 changes (max delta 5.916)
+ML-NNI round 6: LogLk = -1428317.304 NNIs 7 max delta 5.92 Time 106.96
+    107.03 seconds: ML NNI round 7 of 25, 18 of 4991 splits, 0 changes
+    107.17 seconds: ML NNI round 7 of 25, 81 of 4991 splits, 0 changes
+    107.29 seconds: ML NNI round 7 of 25, 90 of 4991 splits, 0 changes
+    107.50 seconds: ML NNI round 7 of 25, 108 of 4991 splits, 5 changes (max delta 2.754)
+    108.11 seconds: ML NNI round 7 of 25, 186 of 4991 splits, 7 changes (max delta 4.050)
+ML-NNI round 7: LogLk = -1428306.207 NNIs 7 max delta 4.05 Time 108.14
+    108.38 seconds: ML NNI round 8 of 25, 29 of 4991 splits, 2 changes (max delta 0.312)
+    108.72 seconds: ML NNI round 8 of 25, 66 of 4991 splits, 2 changes (max delta 0.312)
+ML-NNI round 8: LogLk = -1428305.505 NNIs 2 max delta 0.31 Time 108.76
+    108.95 seconds: ML NNI round 9 of 25, 20 of 4991 splits, 0 changes
+    109.17 seconds: ML NNI round 9 of 25, 49 of 4991 splits, 0 changes
+ML-NNI round 9: LogLk = -1428305.464 NNIs 0 max delta 0.00 Time 109.20
+Turning off heuristics for final round of ML NNIs (converged)
+    109.29 seconds: ML NNI round 10 of 25, 36 of 4991 splits, 0 changes
+    109.45 seconds: ML NNI round 10 of 25, 120 of 4991 splits, 0 changes
+    109.55 seconds: ML NNI round 10 of 25, 203 of 4991 splits, 0 changes
+    109.73 seconds: ML NNI round 10 of 25, 341 of 4991 splits, 0 changes
+    109.93 seconds: ML NNI round 10 of 25, 439 of 4991 splits, 0 changes
+    110.04 seconds: ML NNI round 10 of 25, 553 of 4991 splits, 0 changes
+    110.30 seconds: ML NNI round 10 of 25, 698 of 4991 splits, 2 changes (max delta 4.626)
+    110.46 seconds: ML NNI round 10 of 25, 765 of 4991 splits, 2 changes (max delta 4.626)
+    110.59 seconds: ML NNI round 10 of 25, 932 of 4991 splits, 4 changes (max delta 4.626)
+    110.69 seconds: ML NNI round 10 of 25, 1017 of 4991 splits, 5 changes (max delta 4.626)
+    110.81 seconds: ML NNI round 10 of 25, 1046 of 4991 splits, 5 changes (max delta 4.626)
+    110.95 seconds: ML NNI round 10 of 25, 1204 of 4991 splits, 5 changes (max delta 4.626)
+    111.09 seconds: ML NNI round 10 of 25, 1274 of 4991 splits, 6 changes (max delta 4.626)
+    111.20 seconds: ML NNI round 10 of 25, 1449 of 4991 splits, 9 changes (max delta 4.626)
+    111.34 seconds: ML NNI round 10 of 25, 1470 of 4991 splits, 9 changes (max delta 4.626)
+    111.50 seconds: ML NNI round 10 of 25, 1544 of 4991 splits, 10 changes (max delta 7.944)
+    111.62 seconds: ML NNI round 10 of 25, 1719 of 4991 splits, 14 changes (max delta 7.944)
+    112.18 seconds: ML NNI round 10 of 25, 1873 of 4991 splits, 15 changes (max delta 7.944)
+    112.34 seconds: ML NNI round 10 of 25, 1900 of 4991 splits, 15 changes (max delta 7.944)
+    112.45 seconds: ML NNI round 10 of 25, 2209 of 4991 splits, 15 changes (max delta 7.944)
+    112.60 seconds: ML NNI round 10 of 25, 2289 of 4991 splits, 16 changes (max delta 7.944)
+    112.75 seconds: ML NNI round 10 of 25, 2352 of 4991 splits, 16 changes (max delta 7.944)
+    113.36 seconds: ML NNI round 10 of 25, 2463 of 4991 splits, 16 changes (max delta 7.944)
+    113.52 seconds: ML NNI round 10 of 25, 2599 of 4991 splits, 16 changes (max delta 7.944)
+    113.75 seconds: ML NNI round 10 of 25, 2786 of 4991 splits, 16 changes (max delta 7.944)
+    113.86 seconds: ML NNI round 10 of 25, 2966 of 4991 splits, 17 changes (max delta 7.944)
+    114.05 seconds: ML NNI round 10 of 25, 2989 of 4991 splits, 17 changes (max delta 7.944)
+    114.25 seconds: ML NNI round 10 of 25, 3015 of 4991 splits, 18 changes (max delta 7.944)
+    114.47 seconds: ML NNI round 10 of 25, 3076 of 4991 splits, 18 changes (max delta 7.944)
+    114.85 seconds: ML NNI round 10 of 25, 3325 of 4991 splits, 19 changes (max delta 8.746)
+    114.98 seconds: ML NNI round 10 of 25, 3432 of 4991 splits, 19 changes (max delta 8.746)
+    115.41 seconds: ML NNI round 10 of 25, 3584 of 4991 splits, 19 changes (max delta 8.746)
+    115.55 seconds: ML NNI round 10 of 25, 3784 of 4991 splits, 19 changes (max delta 8.746)
+    115.78 seconds: ML NNI round 10 of 25, 3914 of 4991 splits, 20 changes (max delta 8.746)
+    116.04 seconds: ML NNI round 10 of 25, 3967 of 4991 splits, 20 changes (max delta 8.746)
+    116.17 seconds: ML NNI round 10 of 25, 4068 of 4991 splits, 20 changes (max delta 8.746)
+    116.34 seconds: ML NNI round 10 of 25, 4138 of 4991 splits, 21 changes (max delta 8.746)
+    116.46 seconds: ML NNI round 10 of 25, 4279 of 4991 splits, 21 changes (max delta 8.746)
+    116.75 seconds: ML NNI round 10 of 25, 4366 of 4991 splits, 23 changes (max delta 8.746)
+    116.87 seconds: ML NNI round 10 of 25, 4410 of 4991 splits, 23 changes (max delta 8.746)
+    117.28 seconds: ML NNI round 10 of 25, 4512 of 4991 splits, 23 changes (max delta 8.746)
+    117.54 seconds: ML NNI round 10 of 25, 4612 of 4991 splits, 23 changes (max delta 8.746)
+    117.68 seconds: ML NNI round 10 of 25, 4686 of 4991 splits, 24 changes (max delta 8.746)
+    117.81 seconds: ML NNI round 10 of 25, 4716 of 4991 splits, 24 changes (max delta 8.746)
+    118.24 seconds: ML NNI round 10 of 25, 4798 of 4991 splits, 24 changes (max delta 8.746)
+    119.02 seconds: ML NNI round 10 of 25, 4898 of 4991 splits, 24 changes (max delta 8.746)
+    119.71 seconds: ML NNI round 10 of 25, 4991 of 4991 splits, 24 changes (max delta 8.746)
+ML-NNI round 10: LogLk = -1428244.042 NNIs 24 max delta 8.75 Time 119.74 (final)
+    120.24 seconds: ML Lengths 101 of 4991 splits
+    120.74 seconds: ML Lengths 501 of 4991 splits
+    121.24 seconds: ML Lengths 901 of 4991 splits
+    121.76 seconds: ML Lengths 1301 of 4991 splits
+    122.29 seconds: ML Lengths 1701 of 4991 splits
+    122.42 seconds: ML Lengths 2001 of 4991 splits
+    122.84 seconds: ML Lengths 2101 of 4991 splits
+    123.00 seconds: ML Lengths 2401 of 4991 splits
+    123.35 seconds: ML Lengths 2501 of 4991 splits
+    123.53 seconds: ML Lengths 2801 of 4991 splits
+    123.86 seconds: ML Lengths 2901 of 4991 splits
+    124.13 seconds: ML Lengths 3201 of 4991 splits
+    124.41 seconds: ML Lengths 3301 of 4991 splits
+    124.70 seconds: ML Lengths 3601 of 4991 splits
+    124.93 seconds: ML Lengths 3701 of 4991 splits
+    125.06 seconds: ML Lengths 3901 of 4991 splits
+    125.33 seconds: ML Lengths 4001 of 4991 splits
+    125.55 seconds: ML Lengths 4101 of 4991 splits
+    125.67 seconds: ML Lengths 4201 of 4991 splits
+    125.95 seconds: ML Lengths 4401 of 4991 splits
+    126.15 seconds: ML Lengths 4501 of 4991 splits
+    126.34 seconds: ML Lengths 4601 of 4991 splits
+    127.14 seconds: ML Lengths 4701 of 4991 splits
+Optimize all lengths: LogLk = -1427566.131 Time 127.21
+    128.84 seconds: ML split tests for    100 of   4990 internal splits
+    128.95 seconds: ML split tests for    200 of   4990 internal splits
+    129.06 seconds: ML split tests for    400 of   4990 internal splits
+    130.62 seconds: ML split tests for    500 of   4990 internal splits
+    130.80 seconds: ML split tests for    700 of   4990 internal splits
+    132.26 seconds: ML split tests for    900 of   4990 internal splits
+    132.56 seconds: ML split tests for   1100 of   4990 internal splits
+    132.75 seconds: ML split tests for   1200 of   4990 internal splits
+    133.83 seconds: ML split tests for   1300 of   4990 internal splits
+    134.09 seconds: ML split tests for   1500 of   4990 internal splits
+    134.44 seconds: ML split tests for   1600 of   4990 internal splits
+    135.34 seconds: ML split tests for   1700 of   4990 internal splits
+    135.57 seconds: ML split tests for   1900 of   4990 internal splits
+    135.94 seconds: ML split tests for   2000 of   4990 internal splits
+    136.80 seconds: ML split tests for   2100 of   4990 internal splits
+    137.01 seconds: ML split tests for   2300 of   4990 internal splits
+    137.42 seconds: ML split tests for   2400 of   4990 internal splits
+    138.25 seconds: ML split tests for   2500 of   4990 internal splits
+    138.46 seconds: ML split tests for   2700 of   4990 internal splits
+    138.92 seconds: ML split tests for   2800 of   4990 internal splits
+    139.68 seconds: ML split tests for   2900 of   4990 internal splits
+    139.92 seconds: ML split tests for   3100 of   4990 internal splits
+    140.58 seconds: ML split tests for   3200 of   4990 internal splits
+    141.17 seconds: ML split tests for   3300 of   4990 internal splits
+    141.32 seconds: ML split tests for   3400 of   4990 internal splits
+    141.48 seconds: ML split tests for   3500 of   4990 internal splits
+    142.11 seconds: ML split tests for   3600 of   4990 internal splits
+    142.69 seconds: ML split tests for   3700 of   4990 internal splits
+    142.91 seconds: ML split tests for   3800 of   4990 internal splits
+    143.02 seconds: ML split tests for   3900 of   4990 internal splits
+    143.67 seconds: ML split tests for   4000 of   4990 internal splits
+    144.30 seconds: ML split tests for   4100 of   4990 internal splits
+    144.64 seconds: ML split tests for   4200 of   4990 internal splits
+    145.39 seconds: ML split tests for   4400 of   4990 internal splits
+    146.11 seconds: ML split tests for   4500 of   4990 internal splits
+    146.84 seconds: ML split tests for   4700 of   4990 internal splits
+Total time: 148.24 seconds Unique: 4993/4993 Bad splits: 4923/4990 Worst delta-LogLk 22.548
+TreeCompleted
