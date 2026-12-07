@@ -1,0 +1,21 @@
+     007-9951-1 (thread    2) worse      007-9952-0 (thread    1) identical     007-9952-1 (thread    2) identical     007-9952-1 (thread    2) worse      007-9953-0 (thread    2) identical     007-9953-0 (thread    2) worse      007-9954-1 (thread    2) identical     007-9954-1 (thread    2) worse      007-9955-0 (thread    4) worse      007-9956-1 (thread    4) identical     007-9956-1 (thread    4) worse      007-9957-0 (thread    1) worse      007-9958-0 (thread    4) identical     007-9958-0 (thread    4) worse      007-9959-1 (thread    1) identical     007-9959-1 (thread    1) worse      007-9960-1 (thread    1) identical     007-9960-1 (thread    1) worse      007-9961-0 (thread    4) identical     007-9961-0 (thread    3) identical     007-9961-0 (thread    1) identical     007-9961-0 (thread    4) worse      007-9962-1 (thread    4) identical     007-9962-1 (thread    4) worse      007-9963-0 (thread    1) worse      007-9964-1 (thread    1) identical     007-9964-1 (thread    1) worse      007-9965-0 (thread    2) identical     007-9965-0 (thread    4) identical     007-9965-0 (thread    3) worse      007-9966-1 (thread    3) identical     007-9966-1 (thread    3) worse      007-9967-0 (thread    1) identical     007-9967-0 (thread    3) identical     007-9967-0 (thread    3) worse      007-9968-0 (thread    2) worse      007-9969-1 (thread    3) identical     007-9969-1 (thread    3) worse      007-9970-1 (thread    3) identical     007-9970-1 (thread    3) worse      007-9971-0 (thread    4) worse      007-9972-1 (thread    4) identical     007-9972-1 (thread    4) worse      007-9973-0 (thread    1) worse      007-9974-0 (thread    2) identical     007-9974-0 (thread    3) identical     007-9974-1 (thread    1) identical     007-9974-0 (thread    4) identical     007-9974-0 (thread    2) worse      007-9975-1 (thread    1) worse      007-9976-1 (thread    1) identical     007-9976-0 (thread    3) worse      007-9977-1 (thread    1) worse      007-9978-0 (thread    4) worse      007-9979-1 (thread    4) identical     007-9979-1 (thread    4) worse      007-9980-0 (thread    2) identical     007-9980-0 (thread    3) identical     007-9980-1 (thread    1) identical     007-9980-0 (thread    2) worse      007-9981-0 (thread    3) worse      007-9982-1 (thread    1) worse      
+Converged.
+
+Converged2.
+done
+dvtditr (aa) Version 7.505
+alg=A, model=BLOSUM62, 1.53, -0.00, -0.00, noshift, amax=0.0
+4 thread(s)
+
+
+Strategy:
+ FFT-NS-i (Accurate but slow)
+ Iterative refinement method (max. 16 iterations)
+
+If unsure which option to use, try 'mafft --auto input > output'.
+For more information, see 'mafft --help', 'mafft --man' and the mafft page.
+
+The default gap scoring scheme has been changed in version 7.110 (2013 Oct).
+It tends to insert more gaps into gap-rich regions than previous versions.
+To disable this change, add the --leavegappyregion option.
+
