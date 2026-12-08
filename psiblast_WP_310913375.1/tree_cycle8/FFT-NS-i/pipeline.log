@@ -1,5 +1,0 @@
-10:45:15 MAFFT FFT-NS-i start
-13:47:10 MAFFT done: 4993 seqs;  FFT-NS-i (Accurate but slow)
-13:49:36 VeryFastTree done: Total time: 145.63 seconds Unique: 4993/4993 Bad splits: 4899/4990 Worst delta-LogLk 20.995
-leaves 4993, without pE 0, pE range 10.4-160.0
-13:49:46 ALL DONE
