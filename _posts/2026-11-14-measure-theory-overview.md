@@ -42,7 +42,7 @@ been written up yet.
 **Chapter 3 — Integration**
 
 - [3A Integration with Respect to a Measure](/posts/measure-theory-3a-integration-with-respect-to-a-measure/)
-- 3B Limits of Integrals & Integrals of Limits
+- [3B Limits of Integrals & Integrals of Limits](/posts/measure-theory-3b-limits-of-integrals-and-integrals-of-limits/)
 
 **Chapter 4 — Differentiation**
 
