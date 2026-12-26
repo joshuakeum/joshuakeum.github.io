@@ -42,12 +42,12 @@ been written up yet.
 **Chapter 3 — Integration**
 
 - [3A Integration with Respect to a Measure](/posts/measure-theory-3a-integration-with-respect-to-a-measure/)
-- 3B Limits of Integrals & Integrals of Limits
+- [3B Limits of Integrals & Integrals of Limits](/posts/measure-theory-3b-limits-of-integrals-and-integrals-of-limits/)
 
 **Chapter 4 — Differentiation**
 
-- 4A Hardy–Littlewood Maximal Function
-- 4B Derivatives of Integrals
+- [4A Hardy–Littlewood Maximal Function](/posts/measure-theory-4a-hardy-littlewood-maximal-function/)
+- [4B Derivatives of Integrals](/posts/measure-theory-4b-derivatives-of-integrals/)
 
 **Chapter 5 — Product Measures**
 
