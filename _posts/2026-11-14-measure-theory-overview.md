@@ -47,7 +47,7 @@ been written up yet.
 **Chapter 4 — Differentiation**
 
 - [4A Hardy–Littlewood Maximal Function](/posts/measure-theory-4a-hardy-littlewood-maximal-function/)
-- 4B Derivatives of Integrals
+- [4B Derivatives of Integrals](/posts/measure-theory-4b-derivatives-of-integrals/)
 
 **Chapter 5 — Product Measures**
 
